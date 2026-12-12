@@ -1,23 +1,23 @@
 <div align="center">
 
 <!-- HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050508,52:7f1d1d,100:0a192f&height=210&section=header&text=0xSujith18&fontSize=58&fontColor=ff2a4b&fontAlignY=38&desc=Sujith%20M%20S%20%7C%20Full-Stack%20%E2%80%A2%20AI%2FRAG%20%E2%80%A2%20Cloud%20%E2%80%A2%20DevOps&descSize=17&descAlignY=60&descColor=38bdf8&animation=fadeIn" width="100%" alt="0xSujith18 Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:03060a,52:0b2545,100:00e5ff&height=210&section=header&text=0xSujith18&fontSize=58&fontColor=00ff9f&fontAlignY=38&desc=Sujith%20M%20S%20%7C%20Full-Stack%20%E2%80%A2%20AI%2FRAG%20%E2%80%A2%20Cloud%20%E2%80%A2%20DevOps&descSize=17&descAlignY=60&descColor=7dd3fc&animation=fadeIn" width="100%" alt="0xSujith18 Header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=FF2A4B&center=true&vCenter=true&width=720&lines=root%400xSujith18%3A~%23+.%2Finit.sh+--stack%3Dfullstack-ai-cloud;%5BACTIVE%5D+Building+Talkit+%7C+Zynthera+%7C+Cognexa;%5BLEARNING%5D+Azure+%E2%80%A2+Kubernetes+%E2%80%A2+Agentic+AI;%5BOPEN%5D+Internships+%E2%80%A2+Hackathons+%E2%80%A2+Open+Source" alt="Terminal Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=720&lines=root%400xSujith18%3A~%23+.%2Finit.sh+--stack%3Dfullstack-ai-cloud;%5BACTIVE%5D+Building+Talkit+%7C+Zynthera+%7C+Cognexa;%5BLEARNING%5D+Azure+%E2%80%A2+Kubernetes+%E2%80%A2+Agentic+AI;%5BOPEN%5D+Internships+%E2%80%A2+Hackathons+%E2%80%A2+Open+Source" alt="Terminal Typing" />
 </a>
 
 <br />
 
-<img src="https://komarev.com/ghpvc/?username=0xSujith18&label=RECON_SCANS&color=ff1e42&style=for-the-badge" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=0xSujith18&label=RECON_SCANS&color=00e5ff&style=for-the-badge" alt="Profile Views" />
 <a href="https://www.linkedin.com/in/m-s-sujith">
-  <img src="https://img.shields.io/badge/LINKEDIN-050508?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LINKEDIN-03060A?style=for-the-badge&logo=linkedin&logoColor=00E5FF" alt="LinkedIn" />
 </a>
 <a href="https://sujith18.netlify.app/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-050508?style=for-the-badge&logo=netlify&logoColor=FF2A4B" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/PORTFOLIO-03060A?style=for-the-badge&logo=netlify&logoColor=00FF9F" alt="Portfolio" />
 </a>
 <a href="mailto:sujith.ms2024cse@sece.ac.in">
-  <img src="https://img.shields.io/badge/ENCRYPTED_MAIL-050508?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
+  <img src="https://img.shields.io/badge/ENCRYPTED_MAIL-03060A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
 </a>
 
 </div>
@@ -66,11 +66,11 @@ const node_0xSujith18 = {
 
 <br /><br />
 
-<img src="https://img.shields.io/badge/LangChain-050508?style=for-the-badge&logo=langchain&logoColor=FF2A4B" alt="LangChain" />
-<img src="https://img.shields.io/badge/RAG-050508?style=for-the-badge&logo=openai&logoColor=38BDF8" alt="RAG" />
-<img src="https://img.shields.io/badge/GenAI-050508?style=for-the-badge&logo=googlegemini&logoColor=FF2A4B" alt="GenAI" />
-<img src="https://img.shields.io/badge/REST_APIs-050508?style=for-the-badge&logo=fastapi&logoColor=38BDF8" alt="REST APIs" />
-<img src="https://img.shields.io/badge/SQL-050508?style=for-the-badge&logo=postgresql&logoColor=FF2A4B" alt="SQL" />
+<img src="https://img.shields.io/badge/LangChain-03060A?style=for-the-badge&logo=langchain&logoColor=00FF9F" alt="LangChain" />
+<img src="https://img.shields.io/badge/RAG-03060A?style=for-the-badge&logo=openai&logoColor=00E5FF" alt="RAG" />
+<img src="https://img.shields.io/badge/GenAI-03060A?style=for-the-badge&logo=googlegemini&logoColor=38BDF8" alt="GenAI" />
+<img src="https://img.shields.io/badge/REST_APIs-03060A?style=for-the-badge&logo=fastapi&logoColor=00FF9F" alt="REST APIs" />
+<img src="https://img.shields.io/badge/SQL-03060A?style=for-the-badge&logo=postgresql&logoColor=00E5FF" alt="SQL" />
 
 </div>
 
@@ -99,7 +99,7 @@ const node_0xSujith18 = {
       </p>
       <p align="center">
         <a href="https://github.com/0xSujith18/Talkit-O">
-          <img src="https://img.shields.io/badge/ACCESS_REPO-050508?style=for-the-badge&logo=github&logoColor=FF2A4B" alt="Talkit Repo" />
+          <img src="https://img.shields.io/badge/ACCESS_REPO-03060A?style=for-the-badge&logo=github&logoColor=00FF9F" alt="Talkit Repo" />
         </a>
       </p>
     </td>
@@ -111,7 +111,7 @@ const node_0xSujith18 = {
       </p>
       <p align="center">
         <a href="https://github.com/0xSujith18/Zynthera">
-          <img src="https://img.shields.io/badge/ACCESS_REPO-050508?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Zynthera Repo" />
+          <img src="https://img.shields.io/badge/ACCESS_REPO-03060A?style=for-the-badge&logo=github&logoColor=00E5FF" alt="Zynthera Repo" />
         </a>
       </p>
     </td>
@@ -123,21 +123,19 @@ const node_0xSujith18 = {
       </p>
       <p align="center">
         <a href="https://github.com/0xSujith18/Cognexa">
-          <img src="https://img.shields.io/badge/ACCESS_REPO-050508?style=for-the-badge&logo=github&logoColor=FF2A4B" alt="Cognexa Repo" />
+          <img src="https://img.shields.io/badge/ACCESS_REPO-03060A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Cognexa Repo" />
         </a>
       </p>
     </td>
   </tr>
 </table>
 
-> `// more_from_lab:` **[NutriVeda](https://github.com/0xSujith18/NutriVeda)** *(Ayurvedic diet planner)* • **[Portfolio](https://github.com/0xSujith18/Portfolio)** • **[Brew-Bloom](https://github.com/0xSujith18/Brew-Bloom)**
-
 <div align="center">
   <a href="https://github.com/0xSujith18/Talkit-O">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=0xSujith18&repo=Talkit-O&theme=dark&bg_color=050508&border_color=ff1e42&title_color=ff2a4b&icon_color=38bdf8&text_color=e2e8f0" alt="Talkit-O Card" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=0xSujith18&repo=Talkit-O&theme=dark&bg_color=03060a&border_color=00ff9f&title_color=00ff9f&icon_color=00e5ff&text_color=e2e8f0" alt="Talkit-O Card" />
   </a>
   <a href="https://github.com/0xSujith18/Zynthera">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=0xSujith18&repo=Zynthera&theme=dark&bg_color=050508&border_color=2563eb&title_color=38bdf8&icon_color=ff2a4b&text_color=e2e8f0" alt="Zynthera Card" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=0xSujith18&repo=Zynthera&theme=dark&bg_color=03060a&border_color=00e5ff&title_color=00e5ff&icon_color=00ff9f&text_color=e2e8f0" alt="Zynthera Card" />
   </a>
 </div>
 
@@ -181,9 +179,9 @@ Yes — open to <b>internships</b>, <b>hackathons</b>, and <b>open-source</b>. R
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3200&pause=1000&color=FF2A4B&center=true&vCenter=true&width=620&lines=%5BEOF%5D+Session+open+%E2%80%94+ready+for+commits%2C+PRs+%26+builds." alt="Footer Terminal" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3200&pause=1000&color=00E5FF&center=true&vCenter=true&width=620&lines=%5BEOF%5D+Session+open+%E2%80%94+ready+for+commits%2C+PRs+%26+builds." alt="Footer Terminal" />
 </a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a192f,50:7f1d1d,100:050508&height=110&section=footer" width="100%" alt="Footer Wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:0b2545,100:03060a&height=110&section=footer" width="100%" alt="Footer Wave" />
 
 </div>
