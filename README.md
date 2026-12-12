@@ -81,7 +81,7 @@ Sujith : Bugsy, get off the keyboard.
 ```text
 ╔══════════════════════ PLAYER STATS ══════════════════════╗
   NAME     : Sujith M S            CLASS : Full-Stack Mage
-  LEVEL    : 2nd-year CSE          GUILD : Sri Eshwar
+  LEVEL    : 3rd-year CSE          GUILD : Sri Eshwar
   ────────────────────────────────────────────────────────
   FRONTEND (React / Next)   ████████░░  80%
   BACKEND  (Node / FastAPI) ████████░░  80%
