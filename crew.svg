@@ -1,0 +1,449 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-labelledby="crew-title crew-desc">
+  <title id="crew-title">0xSujith18 Crew — Chibi Dev, Nimbus, and Bugsy</title>
+  <desc id="crew-desc">An animated dark cyber-purple and navy illustration of a chibi developer typing on a laptop with Nimbus the cloud and Bugsy the bug.</desc>
+
+  <defs>
+    <!-- Dark purple & navy cyber background -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070917" />
+      <stop offset="50%" stop-color="#110b29" />
+      <stop offset="100%" stop-color="#0b1530" />
+    </linearGradient>
+
+    <!-- Subtle floor perspective gradient -->
+    <linearGradient id="floor-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#19103c" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#070917" stop-opacity="0.95" />
+    </linearGradient>
+
+    <!-- Desk surface gradient -->
+    <linearGradient id="desk-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1b1838" />
+      <stop offset="50%" stop-color="#261f4d" />
+      <stop offset="100%" stop-color="#181b3a" />
+    </linearGradient>
+
+    <!-- Hoodie purple gradient -->
+    <linearGradient id="hoodie-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#4c1d95" />
+    </linearGradient>
+
+    <!-- Holographic window gradient -->
+    <linearGradient id="holo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091d36" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#1d1142" stop-opacity="0.9" />
+    </linearGradient>
+
+    <!-- Screen glow -->
+    <radialGradient id="screen-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Nimbus cloud gradient -->
+    <linearGradient id="cloud-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#93c5fd" />
+    </linearGradient>
+
+    <!-- Neon glow filter -->
+    <filter id="neon-cyan" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="neon-violet" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Typing clip paths for holographic terminal -->
+    <clipPath id="type-clip-1">
+      <rect id="type-rect-1" x="56" y="102" width="0" height="22" />
+    </clipPath>
+    <clipPath id="type-clip-2">
+      <rect id="type-rect-2" x="56" y="128" width="0" height="22" />
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+
+    /* Twinkling stars */
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; transform: scale(0.85); }
+      50% { opacity: 1; transform: scale(1.2); }
+    }
+    .star-1 { animation: twinkle 2.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .star-2 { animation: twinkle 3.6s ease-in-out 0.9s infinite; transform-box: fill-box; transform-origin: center; }
+    .star-3 { animation: twinkle 4.2s ease-in-out 1.7s infinite; transform-box: fill-box; transform-origin: center; }
+
+    /* Gentle chibi bobbing */
+    @keyframes devBob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .chibi-body { animation: devBob 2.6s ease-in-out infinite; }
+
+    /* Chibi blinking */
+    @keyframes blinkEyes {
+      0%, 44%, 48%, 92%, 96%, 100% { transform: scaleY(1); }
+      46%, 94% { transform: scaleY(0.08); }
+    }
+    .eyes {
+      animation: blinkEyes 5s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    /* Fast gamer/hacker typing hands */
+    @keyframes typeLeft {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3px); }
+    }
+    @keyframes typeRight {
+      0%, 100% { transform: translateY(-2.5px); }
+      50% { transform: translateY(1px); }
+    }
+    .hand-l { animation: typeLeft 0.32s ease-in-out infinite; }
+    .hand-r { animation: typeRight 0.28s ease-in-out infinite; }
+
+    /* Nimbus cloud float */
+    @keyframes cloudFloat {
+      0%, 100% { transform: translateY(0px) translateX(0px); }
+      50% { transform: translateY(-10px) translateX(4px); }
+    }
+    .nimbus-group { animation: cloudFloat 3.8s ease-in-out infinite; }
+
+    /* Bugsy crawling along the desk */
+    @keyframes bugCrawl {
+      0%, 100% { transform: translateX(0px) translateY(0px); }
+      25% { transform: translateX(28px) translateY(-1.5px); }
+      50% { transform: translateX(52px) translateY(0px); }
+      75% { transform: translateX(24px) translateY(-1.5px); }
+    }
+    .bugsy-group { animation: bugCrawl 6.5s ease-in-out infinite; }
+
+    @keyframes legWiggle {
+      0%, 100% { transform: rotate(-8deg); }
+      50% { transform: rotate(10deg); }
+    }
+    .bug-legs { animation: legWiggle 0.35s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+
+    /* Coffee steam */
+    @keyframes steamRise1 {
+      0% { transform: translateY(4px) scaleX(0.9); opacity: 0; }
+      35% { opacity: 0.75; }
+      100% { transform: translateY(-18px) scaleX(1.15); opacity: 0; }
+    }
+    @keyframes steamRise2 {
+      0% { transform: translateY(6px) scaleX(1.1); opacity: 0; }
+      40% { opacity: 0.65; }
+      100% { transform: translateY(-22px) scaleX(0.85); opacity: 0; }
+    }
+    .steam-1 { animation: steamRise1 2.4s ease-out infinite; }
+    .steam-2 { animation: steamRise2 2.4s ease-out 1.1s infinite; }
+
+    /* Hologram float & scan */
+    @keyframes holoFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    .holo-panel { animation: holoFloat 4.2s ease-in-out infinite; }
+
+    /* Holographic code typing */
+    @keyframes typeLine1 {
+      0%, 5% { width: 0px; }
+      38%, 90% { width: 320px; }
+      97%, 100% { width: 0px; }
+    }
+    @keyframes typeLine2 {
+      0%, 40% { width: 0px; }
+      74%, 90% { width: 320px; }
+      97%, 100% { width: 0px; }
+    }
+    #type-rect-1 { animation: typeLine1 7s steps(36, end) infinite; }
+    #type-rect-2 { animation: typeLine2 7s steps(34, end) infinite; }
+
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .cursor { animation: cursorBlink 0.8s infinite; }
+
+    /* Subtle HUD pulse */
+    @keyframes hudPulse {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    .hud-dot { animation: hudPulse 1.8s ease-in-out infinite; }
+  ]]></style>
+
+  <!-- Background -->
+  <rect width="960" height="400" rx="16" fill="url(#bg-grad)" />
+
+  <!-- Subtle cyber grid backdrop -->
+  <g stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 80 H960 M0 140 H960 M0 200 H960 M0 260 H960" />
+    <path d="M120 0 V320 M240 0 V320 M360 0 V320 M480 0 V320 M600 0 V320 M720 0 V320 M840 0 V320" />
+  </g>
+
+  <!-- Outer neon frame & gamer HUD corner brackets -->
+  <rect x="10" y="10" width="940" height="380" rx="12" fill="none" stroke="#7c3aed" stroke-opacity="0.45" stroke-width="1.5" />
+  <g stroke="#22d3ee" stroke-width="2.5" fill="none" filter="url(#neon-cyan)">
+    <path d="M18 38 V18 H44" />
+    <path d="M916 18 H942 V38" />
+    <path d="M18 362 V382 H44" />
+    <path d="M916 382 H942 V362" />
+  </g>
+
+  <!-- Top HUD status bar -->
+  <g class="mono" font-size="11" fill="#67e8f9" opacity="0.85">
+    <circle cx="36" cy="34" r="4" fill="#22d3ee" class="hud-dot" />
+    <text x="48" y="38">SYS::NIGHT_BUILD_0x18</text>
+    <text x="230" y="38" fill="#a78bfa">[MODE: HACK_AND_GRIND]</text>
+    <text x="720" y="38" fill="#34d399">PARTY: 3/3 ONLINE</text>
+  </g>
+
+  <!-- Crescent Moon & Twinkling Stars -->
+  <g>
+    <path d="M882 54 A24 24 0 1 0 908 86 A19 19 0 1 1 882 54 Z" fill="#e9d5ff" filter="url(#neon-violet)" opacity="0.92" />
+    <!-- Stars -->
+    <g fill="#67e8f9">
+      <polygon class="star-1" points="78,56 80,62 86,64 80,66 78,72 76,66 70,64 76,62" />
+      <polygon class="star-2" points="355,44 357,49 362,51 357,53 355,58 353,53 348,51 353,49" />
+      <polygon class="star-3" points="612,50 614,55 619,57 614,59 612,64 610,59 605,57 610,55" />
+      <polygon class="star-1" points="818,68 820,73 825,75 820,77 818,82 816,77 811,75 816,73" />
+    </g>
+    <g fill="#c084fc">
+      <circle class="star-2" cx="152" cy="48" r="2.2" />
+      <circle class="star-3" cx="448" cy="64" r="1.8" />
+      <circle class="star-1" cx="734" cy="46" r="2" />
+      <circle class="star-2" cx="924" cy="112" r="2.2" />
+      <circle class="star-3" cx="52" cy="210" r="1.8" />
+    </g>
+  </g>
+
+  <!-- Floating Holographic Code Window -->
+  <g class="holo-panel">
+    <rect x="42" y="64" width="332" height="114" rx="10" fill="url(#holo-grad)" stroke="#22d3ee" stroke-width="1.6" filter="url(#neon-cyan)" />
+    <!-- Window header -->
+    <rect x="42" y="64" width="332" height="24" rx="10" fill="#0f294a" opacity="0.85" />
+    <rect x="42" y="78" width="332" height="10" fill="#0f294a" opacity="0.85" />
+    <circle cx="58" cy="76" r="4" fill="#fb7185" />
+    <circle cx="72" cy="76" r="4" fill="#facc15" />
+    <circle cx="86" cy="76" r="4" fill="#34d399" />
+    <text x="102" y="80" class="mono" font-size="10.5" fill="#94a3b8">holo://ship_loop.js</text>
+
+    <!-- Line numbers -->
+    <text x="50" y="116" class="mono" font-size="11" fill="#475569">01</text>
+    <text x="50" y="142" class="mono" font-size="11" fill="#475569">02</text>
+
+    <!-- Typed code lines -->
+    <g clip-path="url(#type-clip-1)">
+      <text x="70" y="116" class="mono" font-size="11.5" fill="#22d3ee">
+        dev.build([<tspan fill="#a78bfa">"Talkit"</tspan>,<tspan fill="#a78bfa">"Zynthera"</tspan>]);
+      </text>
+    </g>
+    <g clip-path="url(#type-clip-2)">
+      <text x="70" y="142" class="mono" font-size="11.5" fill="#34d399">
+        while <tspan fill="#e2e8f0">(learning)</tspan> { dev.<tspan fill="#f472b6">ship</tspan>(); }
+      </text>
+    </g>
+
+    <!-- Status footer inside hologram -->
+    <text x="56" y="166" class="mono" font-size="10" fill="#67e8f9" opacity="0.8">
+      &gt; status: deploying_vibes...
+    </text>
+    <rect x="228" y="157" width="7" height="11" fill="#22d3ee" class="cursor" />
+  </g>
+
+  <!-- Floor -->
+  <rect x="12" y="302" width="936" height="86" rx="8" fill="url(#floor-grad)" />
+
+  <!-- Desk -->
+  <g>
+    <!-- Desk legs -->
+    <rect x="160" y="310" width="14" height="58" rx="3" fill="#171330" stroke="#4c1d95" stroke-width="1" />
+    <rect x="786" y="310" width="14" height="58" rx="3" fill="#171330" stroke="#4c1d95" stroke-width="1" />
+    <!-- Desk top -->
+    <rect x="130" y="294" width="700" height="20" rx="6" fill="url(#desk-grad)" stroke="#7c3aed" stroke-width="1.5" />
+    <!-- Neon desk edge strip -->
+    <line x1="136" y1="308" x2="824" y2="308" stroke="#22d3ee" stroke-width="2" stroke-opacity="0.7" filter="url(#neon-cyan)" />
+  </g>
+
+  <!-- Screen Glow on Desk -->
+  <ellipse cx="480" cy="285" rx="135" ry="38" fill="url(#screen-glow)" />
+
+  <!-- CHIBI DEVELOPER (Center: x=480) -->
+  <g class="chibi-body">
+    <!-- Hoodie Torso -->
+    <path d="M432 294 C432 246, 448 228, 480 228 C512 228, 528 246, 528 294 Z" fill="url(#hoodie-grad)" stroke="#a78bfa" stroke-width="1.5" />
+    <!-- Hoodie collar & drawstrings -->
+    <path d="M452 232 Q480 248 508 232" fill="none" stroke="#c4b5fd" stroke-width="2.5" stroke-linecap="round" />
+    <line x1="468" y1="241" x2="465" y2="262" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round" />
+    <line x1="492" y1="241" x2="495" y2="262" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round" />
+    <circle cx="465" cy="264" r="2.5" fill="#22d3ee" />
+    <circle cx="495" cy="264" r="2.5" fill="#22d3ee" />
+
+    <!-- Headphone band -->
+    <path d="M424 186 C424 134, 536 134, 536 186" fill="none" stroke="#0891b2" stroke-width="8" stroke-linecap="round" />
+    <path d="M426 184 C426 138, 534 138, 534 184" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round" filter="url(#neon-cyan)" />
+
+    <!-- Face -->
+    <ellipse cx="480" cy="186" rx="46" ry="42" fill="#fde2cc" stroke="#d8b4fe" stroke-width="1.2" />
+
+    <!-- Messy dark hair + single ahoge strand sticking up -->
+    <path d="M431 182 C428 148, 452 132, 480 132 C508 132, 532 148, 529 182
+             C522 164, 514 157, 504 166 C498 153, 487 153, 481 167
+             C474 152, 461 153, 456 167 C446 158, 438 164, 431 182 Z"
+          fill="#18122b" />
+    <!-- Side hair tufts -->
+    <path d="M432 174 L424 196 L438 192 Z" fill="#18122b" />
+    <path d="M528 174 L536 196 L522 192 Z" fill="#18122b" />
+    <!-- Single ahoge hair strand sticking up -->
+    <path d="M479 134 Q470 108 492 104 Q482 117 485 134 Z" fill="#18122b" />
+    <path d="M479 134 Q470 108 492 104" fill="none" stroke="#312456" stroke-width="1.5" />
+
+    <!-- Cyan Headphone Earcups -->
+    <rect x="421" y="172" width="16" height="32" rx="7" fill="#0f172a" stroke="#22d3ee" stroke-width="2.5" filter="url(#neon-cyan)" />
+    <rect x="523" y="172" width="16" height="32" rx="7" fill="#0f172a" stroke="#22d3ee" stroke-width="2.5" filter="url(#neon-cyan)" />
+    <line x1="426" y1="181" x2="426" y2="195" stroke="#67e8f9" stroke-width="2" stroke-linecap="round" />
+    <line x1="534" y1="181" x2="534" y2="195" stroke="#67e8f9" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Blush -->
+    <ellipse cx="449" cy="197" rx="8" ry="4.5" fill="#fb7185" opacity="0.45" />
+    <ellipse cx="511" cy="197" rx="8" ry="4.5" fill="#fb7185" opacity="0.45" />
+
+    <!-- Big Anime Eyes with Highlights (Animated Blink) -->
+    <g class="eyes">
+      <!-- Left eye -->
+      <ellipse cx="460" cy="184" rx="9.5" ry="11" fill="#1e1b4b" />
+      <ellipse cx="460" cy="186" rx="6.5" ry="7.5" fill="#3b0764" />
+      <circle cx="456.5" cy="180" r="3.4" fill="#ffffff" />
+      <circle cx="463.5" cy="188.5" r="1.7" fill="#67e8f9" />
+      <!-- Right eye -->
+      <ellipse cx="500" cy="184" rx="9.5" ry="11" fill="#1e1b4b" />
+      <ellipse cx="500" cy="186" rx="6.5" ry="7.5" fill="#3b0764" />
+      <circle cx="496.5" cy="180" r="3.4" fill="#ffffff" />
+      <circle cx="503.5" cy="188.5" r="1.7" fill="#67e8f9" />
+    </g>
+
+    <!-- Cute confident smile -->
+    <path d="M474 203 Q480 208 486 203" fill="none" stroke="#9d4edd" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Chibi typing hands -->
+    <g class="hand-l">
+      <circle cx="445" cy="285" r="9" fill="#fde2cc" stroke="#a78bfa" stroke-width="1" />
+    </g>
+    <g class="hand-r">
+      <circle cx="515" cy="285" r="9" fill="#fde2cc" stroke="#a78bfa" stroke-width="1" />
+    </g>
+  </g>
+
+  <!-- Laptop on Desk (back view facing developer, glowing cyber emblem) -->
+  <g>
+    <!-- Laptop base -->
+    <path d="M424 294 L536 294 L544 298 L416 298 Z" fill="#334155" />
+    <!-- Laptop lid -->
+    <rect x="428" y="246" width="104" height="50" rx="5" fill="#0f172a" stroke="#22d3ee" stroke-width="2" filter="url(#neon-cyan)" />
+    <!-- Glowing terminal bracket icon on laptop lid -->
+    <text x="480" y="276" text-anchor="middle" class="mono" font-size="14" font-weight="bold" fill="#22d3ee">&gt;_</text>
+  </g>
+
+  <!-- Steaming Coffee Mug on Desk -->
+  <g>
+    <!-- Steam -->
+    <path class="steam-1" d="M294 252 Q288 242 296 232 Q302 224 294 214" fill="none" stroke="#a5f3fc" stroke-width="2.2" stroke-linecap="round" />
+    <path class="steam-2" d="M306 252 Q312 241 304 231 Q298 223 306 212" fill="none" stroke="#c4b5fd" stroke-width="2" stroke-linecap="round" />
+    <!-- Mug handle -->
+    <path d="M318 265 C330 265, 330 286, 318 286" fill="none" stroke="#a78bfa" stroke-width="4" stroke-linecap="round" />
+    <!-- Mug body -->
+    <rect x="282" y="258" width="38" height="36" rx="5" fill="#1e1b4b" stroke="#22d3ee" stroke-width="1.8" />
+    <rect x="285" y="261" width="32" height="6" rx="2" fill="#7c3aed" opacity="0.6" />
+    <text x="301" y="282" text-anchor="middle" class="mono" font-size="9" fill="#67e8f9">0xCAFE</text>
+  </g>
+
+  <!-- NIMBUS (Floating Cloud with Face) -->
+  <g class="nimbus-group">
+    <!-- Speech bubble -->
+    <rect x="668" y="64" width="154" height="34" rx="10" fill="#0f172a" stroke="#22d3ee" stroke-width="1.5" filter="url(#neon-cyan)" />
+    <polygon points="737,98 745,108 753,98" fill="#0f172a" stroke="#22d3ee" stroke-width="1.5" />
+    <line x1="738" y1="98" x2="752" y2="98" stroke="#0f172a" stroke-width="2.5" />
+    <text x="745" y="85" text-anchor="middle" class="mono" font-size="11.5" font-weight="bold" fill="#67e8f9">Ship it? Please?</text>
+
+    <!-- Cloud body -->
+    <g filter="url(#neon-cyan)">
+      <circle cx="717" cy="158" r="23" fill="url(#cloud-grad)" />
+      <circle cx="745" cy="144" r="28" fill="url(#cloud-grad)" />
+      <circle cx="776" cy="156" r="23" fill="url(#cloud-grad)" />
+      <rect x="715" y="150" width="63" height="31" rx="14" fill="url(#cloud-grad)" />
+    </g>
+    <!-- Nimbus cute face -->
+    <circle cx="732" cy="156" r="3.5" fill="#1e1b4b" />
+    <circle cx="760" cy="156" r="3.5" fill="#1e1b4b" />
+    <circle cx="731" cy="154.8" r="1.2" fill="#ffffff" />
+    <circle cx="759" cy="154.8" r="1.2" fill="#ffffff" />
+    <ellipse cx="725" cy="162" rx="4.5" ry="2.5" fill="#fb7185" opacity="0.55" />
+    <ellipse cx="767" cy="162" rx="4.5" ry="2.5" fill="#fb7185" opacity="0.55" />
+    <path d="M741 162 Q746 167 751 162" fill="none" stroke="#1e1b4b" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Nimbus name tag -->
+    <rect x="701" y="190" width="88" height="22" rx="6" fill="#0c1e36" stroke="#22d3ee" stroke-width="1.2" />
+    <text x="745" y="205" text-anchor="middle" class="mono" font-size="11" font-weight="bold" fill="#67e8f9">Nimbus</text>
+  </g>
+
+  <!-- BUGSY (Tiny Pink-Red Bug Crawling Along the Desk) -->
+  <g class="bugsy-group">
+    <!-- Speech bubble -->
+    <rect x="578" y="218" width="136" height="30" rx="9" fill="#0f172a" stroke="#f43f5e" stroke-width="1.5" />
+    <polygon points="638,248 644,256 650,248" fill="#0f172a" stroke="#f43f5e" stroke-width="1.5" />
+    <line x1="639" y1="248" x2="649" y2="248" stroke="#0f172a" stroke-width="2.5" />
+    <text x="646" y="237" text-anchor="middle" class="mono" font-size="11" font-weight="bold" fill="#fda4af">I'm a feature!</text>
+
+    <!-- Bug legs -->
+    <g class="bug-legs" stroke="#fb7185" stroke-width="2" stroke-linecap="round">
+      <line x1="632" y1="291" x2="628" y2="296" />
+      <line x1="642" y1="291" x2="640" y2="296" />
+      <line x1="652" y1="291" x2="654" y2="296" />
+      <line x1="660" y1="291" x2="664" y2="296" />
+    </g>
+    <!-- Bug antennae -->
+    <path d="M658 274 Q665 264 671 266" fill="none" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M653 273 Q658 262 663 262" fill="none" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" />
+    <circle cx="671" cy="266" r="2" fill="#fda4af" />
+    <circle cx="663" cy="262" r="2" fill="#fda4af" />
+    <!-- Bug body -->
+    <ellipse cx="646" cy="283" rx="18" ry="12" fill="#e11d48" stroke="#fda4af" stroke-width="1.4" />
+    <path d="M630 280 Q646 276 662 280" fill="none" stroke="#9f1239" stroke-width="1.5" />
+    <!-- Bug cute eyes -->
+    <circle cx="654" cy="280" r="3" fill="#ffffff" />
+    <circle cx="655" cy="280" r="1.5" fill="#0f172a" />
+    <circle cx="660" cy="282" r="2.5" fill="#ffffff" />
+    <circle cx="661" cy="282" r="1.2" fill="#0f172a" />
+  </g>
+
+  <!-- Name Tags Under Chibi Dev & Bugsy -->
+  <g class="mono" font-size="11.5" text-anchor="middle">
+    <!-- 0xSujith18 tag -->
+    <rect x="422" y="324" width="116" height="24" rx="6" fill="#131032" stroke="#a855f7" stroke-width="1.3" />
+    <text x="480" y="340" fill="#e9d5ff" font-weight="bold">0xSujith18</text>
+
+    <!-- Bugsy tag -->
+    <rect x="626" y="324" width="96" height="24" rx="6" fill="#2a0f24" stroke="#f43f5e" stroke-width="1.3" />
+    <text x="674" y="340" fill="#fda4af" font-weight="bold">Bugsy</text>
+  </g>
+
+  <!-- Bottom Caption -->
+  <text x="480" y="376" text-anchor="middle" class="mono" font-size="13" fill="#94a3b8" letter-spacing="1.5">
+    // the crew behind the code
+  </text>
+</svg>
