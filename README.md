@@ -130,15 +130,6 @@ const node_0xSujith18 = {
   </tr>
 </table>
 
-<div align="center">
-  <a href="https://github.com/0xSujith18/Talkit-O">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=0xSujith18&repo=Talkit-O&theme=dark&bg_color=03060a&border_color=00ff9f&title_color=00ff9f&icon_color=00e5ff&text_color=e2e8f0" alt="Talkit-O Card" />
-  </a>
-  <a href="https://github.com/0xSujith18/Zynthera">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=0xSujith18&repo=Zynthera&theme=dark&bg_color=03060a&border_color=00e5ff&title_color=00e5ff&icon_color=00ff9f&text_color=e2e8f0" alt="Zynthera Card" />
-  </a>
-</div>
-
 ---
 
 ## `[0x05]` `$ tail -n 4 /var/log/git.fake`
