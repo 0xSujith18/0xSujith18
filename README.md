@@ -49,7 +49,7 @@ const node_0xSujith18 = {
 ## `[0x02]` `$ ./crew.sh`
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/0xSujith18/0xSujith18/main/assets/crew.svg" width="100%" alt="0xSujith18 Animated Crew" />
+  <img src="https://raw.githubusercontent.com/0xSujith18/0xSujith18/main/crew.svg" width="100%" alt="0xSujith18 Animated Crew" />
 </div>
 
 > **`0xSujith18`** (Night-Shift Dev) • **`Nimbus`** (Deploy Cloud) • **`Bugsy`** (Desk Glitch — *"I'm a feature!"*, joke)
